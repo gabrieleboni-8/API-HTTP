@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Stranger Things",
+    "category": "serie",
+    "genre": "fantasy",
+    "rating": 8
+  },
+  {
+    "title": "Breaking Bad",
+    "category": "serie",
+    "genre": "drammatico",
+    "rating": 10
+  },
+  {
+    "title": "Avatar: La Via dell'Acqua",
+    "category": "film",
+    "genre": "fantasy",
+    "rating": 7
+  },
+  {
+    "title": "Spider-Man: Into the Spider-Verse",
+    "category": "film",
+    "genre": "animazione",
+    "rating": 9
+  },
+  {
+    "title": "La Casa di Carta",
+    "category": "serie",
+    "genre": "thriller",
+    "rating": 8
+  },
+  {
+    "title": "Il Cavaliere Oscuro",
+    "category": "film",
+    "genre": "thriller",
+    "rating": 9
+  },
+  {
+    "title": "Inside Out",
+    "category": "film",
+    "genre": "animazione",
+    "rating": 8
+  },
+  {
+    "title": "The Witcher",
+    "category": "serie",
+    "genre": "fantasy",
+    "rating": 7
+  },
+  {
+    "title": "Game of Thrones",
+    "category": "serie",
+    "genre": "fantasy",
+    "rating": 9
+  },
+  {
+    "title": "Oppenheimer",
+    "category": "film",
+    "genre": "drammatico",
+    "rating": 9
+  },
+  {
+    "title": "The Mandalorian",
+    "category": "serie",
+    "genre": "fantascienza",
+    "rating": 8
+  },
+  {
+    "title": "Interstellar",
+    "category": "film",
+    "genre": "fantascienza",
+    "rating": 9
+  },
+  {
+    "title": "Mercoledì",
+    "category": "serie",
+    "genre": "fantasy",
+    "rating": 7
+  },
+  {
+    "title": "Zootropolis",
+    "category": "film",
+    "genre": "animazione",
+    "rating": 8
+  }
+]
+
