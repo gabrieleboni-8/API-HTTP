@@ -5,7 +5,7 @@ import json
 from bson import ObjectId
 from pymongo import AsyncMongoClient
 
-client = AsyncMongoClient("mongodb://mongo:27017") # mongo è il nome del container
+client = AsyncMongoClient("mongodb://localhost:27017") # mongo è il nome del container da mettere al posto di localhost
 db = client["media_db"]
 media_collection = db["media"]
 
@@ -20,22 +20,22 @@ class MediaHandler(tornado.web.RequestHandler):
         if title:
             filtro["title"] = title  
         
-        if category and (category == "film" or category == "serie"):
+        if category:
+            if category != "film" or category != "serie":
+                self.set_status(400)
+                self.write({"error" : "category dev'essere film o serie"})
+                return
             filtro["category"] = category
-        else:
-            self.set_status(400)
-            self.write({"error" : "category dev'essere film o serie"})
-            return
         
         if genre:
             filtro["genre"] = genre
         
         if min_rating and (min_rating <= 10 and min_rating > 0 and isinstance(min_rating, int)):
+            if not (min_rating <= 10 and min_rating > 0 and isinstance(min_rating, int)):
+                self.set_status(400)
+                self.write({"error" : "min_rating dev'essere tra 1 e 10"})
+                return
             filtro["min_rating"] = min_rating
-        else:
-            self.set_status(400)
-            self.write({"error" : "min_rating dev'essere tra 1 e 10"})
-            return
 
         medias = await media_collection.find(filtro).to_list()
         for media in medias:
